@@ -1,5 +1,7 @@
 
 <?php
+require_once __DIR__ . '/includes/auth.php';
+requireLogin();
 // AirAsia Rewards - Gift Card Details
 
 require_once __DIR__ . '/includes/db.php';
@@ -66,7 +68,7 @@ require __DIR__ . '/includes/nav.php';
 
         <!-- Update and Delete buttons -->
         <div style="margin-top: 25px;">
-
+<?php if (($_SESSION['role'] ?? '') === 'Admin'): ?>
             <a
                 href="card-update.php?id=<?= (int)$card['cardId'] ?>"
                 style="display: inline-block;
@@ -94,9 +96,24 @@ require __DIR__ . '/includes/nav.php';
                        font-weight: bold;
                        font-size: 16px;"
             >Delete Gift Card</a>
-
+<?php endif; ?>
         </div>
+<?php if (($_SESSION['role'] ?? '') === 'Customer'): ?>
 
+    <form action="card-redeem.php" method="POST"
+          style="margin-top: 25px;">
+
+        <input type="hidden" name="cardId"
+               value="<?= (int)$card['cardId'] ?>">
+
+        <input type="hidden" name="csrf_token"
+               value="<?= htmlspecialchars($_SESSION['redeem_token'] ??= bin2hex(random_bytes(32)), ENT_QUOTES, 'UTF-8') ?>">
+
+        <button type="submit">Redeem Gift Card</button>
+
+    </form>
+
+<?php endif; ?>
         <p style="margin-top: 25px;">
             <a href="card-list.php">Back to Gift Card List</a>
         </p>

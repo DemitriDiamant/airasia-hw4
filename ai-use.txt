@@ -13,3 +13,19 @@ Prompts Used:
 
 Example of AI Assistance:
 ChatGPT helped me fix issues with my gift card features and button styling. I also used it to help run validation tests and check for errors. After making changes, I tested the website myself to confirm everything worked.
+HW4 AI Use:
+
+I used ChatGPT as a resource while working on my AirAsia HW4 assignment. It helped me understand authentication, user permissions, and certain parts of the PHP code. I implemented the suggested code in GitHub Codespaces, reviewed the changes, and tested the website to make sure the features worked correctly.
+
+Summary of Prompts Used:
+1. Help me understand how to implement login and logout functionality.
+2. Help me restrict certain features based on account type.
+3. Help me with the PHP code for the Add Customer page.
+4. Help me identify and troubleshoot errors in my website.
+5. Help me verify that my website meets the assignment requirements.
+
+Example of AI Assistance:
+
+During the assignment, I encountered several issues with the navigation menu, administrative buttons, and login page styling. I used ChatGPT to help identify what was causing these issues. I made changes to the necessary files and retested the website after each correction. I also tested both Admin and Standard accounts to make sure their permissions worked correctly.
+
+AI provided guidance and coding assistance throughout the assignment, while I implemented the changes, worked through errors, and manually tested the functionality of my website.

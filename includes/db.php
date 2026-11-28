@@ -1,4 +1,3 @@
-
 <?php
 // AirAsia Rewards - SQLite Database Connection
 

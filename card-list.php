@@ -1,5 +1,7 @@
 
 <?php
+require_once __DIR__ . '/includes/auth.php';
+requireLogin();
 // AirAsia Rewards - Gift Card List
 
 require_once __DIR__ . '/includes/db.php';
@@ -25,9 +27,9 @@ require __DIR__ . '/includes/nav.php';
     <h2>Available Gift Cards</h2>
 
     <p>Browse our gift cards and redeem your reward points.</p>
-
+<?php if (($_SESSION['role'] ?? '') === 'Admin'): ?>
     <a class="btn" href="card-add.php">Add Gift Card</a>
-
+<?php endif; ?>
     <div class="card-grid">
 
         <?php if (empty($giftCards)): ?>

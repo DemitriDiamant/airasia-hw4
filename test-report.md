@@ -1,4 +1,4 @@
-# AirAsia HW3 – Testing Report
+# AirAsia HW3 and HW4 - Testing Report
 
 ## Project Overview
 This project is an AirAsia Rewards gift card management website built using PHP and SQLite. The application allows users to view, add, update, and delete gift cards.
@@ -54,3 +54,51 @@ I tested the application again after making these changes.
 ## Conclusion
 
 The main gift card management features worked during manual testing. The PHP validation checks rejected invalid negative values, and all seven automated validation tests passed.
+## HW4 Authentication and Authorization Testing
+
+| Test | Result |
+|---|---|
+| Admin login | Passed |
+| Standard customer login | Passed |
+| Invalid username or password | Passed |
+| Logout functionality | Passed |
+| Admin navigation displays management options | Passed |
+| Standard customer navigation hides management options | Passed |
+| Admin can create a new customer | Passed |
+| Newly created customer can log in | Passed |
+| Standard customer cannot access card-add.php | Passed |
+| Standard customer cannot access card-update.php | Passed |
+| Standard customer cannot access card-delete.php | Passed |
+| Standard customer cannot access cust-add.php | Passed |
+
+## HW4 Issues and Fixes
+
+During development, I corrected the navigation and gift card
+details pages so that administrative buttons are only visible
+to administrators. I also fixed the login page styling and
+tested direct access to restricted pages.
+
+## HW4 Conclusion
+
+The application successfully supports authentication, logout,
+role-based authorization, and customer account creation.
+Standard customers can browse gift cards but cannot access
+administrative functions. Restricted pages returned an
+Access denied message during testing.
+## HW4 Automated Regression Testing
+
+I reran the automated validation tests after completing
+the HW4 changes.
+
+Results: 8 passed, 0 failed.
+
+All eight gift card validation tests passed.
+## HW4 Gift Card Redemption Testing
+
+I logged in as pjones and successfully redeemed a Starbucks gift card for 2,500 reward points. I verified that the customer's balance decreased from 5,000 to 2,500 points.
+
+I also attempted to redeem a gift card that required more points than the customer had available. The application correctly displayed an insufficient reward points message.
+
+I used SQLite commands in the terminal to verify that the successful redemption was recorded in the database and that the unsuccessful redemption did not deduct additional points.
+
+Results: All redemption tests passed.

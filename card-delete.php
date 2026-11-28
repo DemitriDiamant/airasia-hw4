@@ -1,5 +1,7 @@
 
 <?php
+require_once __DIR__ . '/includes/auth.php';
+requireAdmin();
 // AirAsia Rewards - Delete Gift Card
 require_once __DIR__ . '/includes/db.php';
 

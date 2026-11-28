@@ -32,3 +32,9 @@ VALUES
 ('Best Buy Gift Card', 'Shopping', 75.00, 7500),
 ('PlayStation Gift Card', 'Entertainment', 50.00, 5000),
 ('Xbox Gift Card', 'Entertainment', 25.00, 2500);
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (1, 'pjones', '$2y$12$puihh7QV9ZDYCMGlqpUbFe4gByvrUpyB4fv5x0FVfSHmYPYDhYpP.', 'P', 'Jones', 'Customer');
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (2, 'customer2', '$2y$12$03LG5TffLUJUnfCT/17Yj.Ie6/GUmLyauEI.YhSIlQXwPI/zOq7Z2', 'Sample', 'Two', 'Customer');
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (3, 'customer3', '$2y$12$r3m3x4CV0R8z2yXIm/zYe.n5nUWoLGXSrDRX2queOJwvotrPsBagi', 'Sample', 'Three', 'Customer');
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (4, 'customer4', '$2y$12$.Mz8AAvIVjQq93OzDPP9aukcuxVPi.Gwu6e1jkVvvTqRVEASjANYO', 'Sample', 'Four', 'Customer');
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (5, 'customer5', '$2y$12$dukpO9x9egBbBENice1W.e6U.iGmQg1OgXpW8AmrE65ZFa2OTInUq', 'Sample', 'Five', 'Customer');
+INSERT INTO USER (userId, userName, password, firstName, lastName, role) VALUES (6, 'bsmith', '$2y$12$jy.BR2rUOu0WrymmrKNHoeM7nipCFlDNB0fcsL2wKtQZFF7vrMpKe', 'B', 'Smith', 'Admin');
